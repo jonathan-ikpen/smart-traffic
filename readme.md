@@ -77,6 +77,12 @@ Read more about object detection model used, working of the algorithm, and devel
 ```
 
 ----------------------------------------
+### Documentation
+
+#### Controls - [https://github.com/jonathan-ikpen/smart-traffic/blob/main/controls.md](https://github.com/jonathan-ikpen/smart-traffic/blob/main/controls.md)
+
+
+----------------------------------------
 ### Acknowledgement
 
 This project is an extension of [https://github.com/mihir-m-gandhi/Adaptive-Traffic-Signal-Timer](https://github.com/mihir-m-gandhi/Adaptive-Traffic-Signal-Timer)
