@@ -54,7 +54,7 @@ Read more about object detection model used, working of the algorithm, and devel
 
 * Step I: Clone the Repository
 ```sh
-      $ git clone https://github.com/mihir-m-gandhi/Adaptive-Traffic-Signal-Timer
+      $ git clone https://github.com/jonathan-ikpen/smart-traffic
 ```
 
 * Step II: Download the weights file from [here](https://drive.google.com/file/d/1flTehMwmGg-PMEeQCsDS2VWRLGzV6Wdo/view?usp=sharing) and place it in the Adaptive-Traffic-Signal-Timer/Code/YOLO/darkflow/bin directory
@@ -62,7 +62,7 @@ Read more about object detection model used, working of the algorithm, and devel
 * Step III: Install the required packages
 ```sh
       # On the terminal, move into Adaptive-Traffic-Signal-Timer/Code/YOLO/darkflow directory
-      $ cd Adaptive-Traffic-Signal-Timer/Code/YOLO/darkflow
+      $ cd smart-traffic/Code/YOLO/darkflow
       $ pip install -r requirements.txt
       $ python setup.py build_ext --inplace
 ```
@@ -70,9 +70,14 @@ Read more about object detection model used, working of the algorithm, and devel
 * Step IV: Run the code
 ```sh
       # To run vehicle detection
-      $ python vehicle_detection.py
+      $ python detector_all_v2.py
       
       # To run simulation
       $ python simulation.py
 ```
+
+----------------------------------------
+### Acknowledgement
+
+This project is an extension of [https://github.com/mihir-m-gandhi/Adaptive-Traffic-Signal-Timer](https://github.com/mihir-m-gandhi/Adaptive-Traffic-Signal-Timer)
 
